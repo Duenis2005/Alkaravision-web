@@ -1,51 +1,111 @@
 let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
 
-const botones = document.querySelectorAll(".add-cart");
+
+
 const contador = document.querySelector(".cart span");
+
+
 
 function actualizarContador(){
 
-    if(contador){
+   if(contador){
 
-        contador.textContent = carrito.reduce((a,b)=>a+b.cantidad,0);
+       contador.textContent = carrito.reduce((a,b)=>a+b.cantidad,0);
 
-    }
+   }
 
 }
 
+
+
 actualizarContador();
 
-botones.forEach(boton=>{
 
-    boton.addEventListener("click",()=>{
 
-        const nombre = boton.dataset.producto;
-        const precio = Number(boton.dataset.precio);
-        const imagen = "img/productos/" + boton.dataset.imagen;
+document.querySelectorAll(".producto-card").forEach(card=>{
 
-        const existe = carrito.find(p=>p.nombre===nombre);
 
-        if(existe){
 
-            existe.cantidad++;
+   const qtyValor = card.querySelector(".qty-valor");
 
-        }else{
+   const btnMas = card.querySelector(".mas");
 
-            carrito.push({
+   const btnMenos = card.querySelector(".menos");
 
-                nombre,
-                precio,
-                imagen,
-                cantidad:1
+   const btnAgregar = card.querySelector(".add-cart");
 
-            });
 
-        }
 
-        localStorage.setItem("carrito",JSON.stringify(carrito));
+   btnMas.addEventListener("click", ()=>{
 
-        actualizarContador();
+       qtyValor.textContent = Number(qtyValor.textContent) + 1;
 
-    });
+   });
+
+
+
+   btnMenos.addEventListener("click", ()=>{
+
+       if(Number(qtyValor.textContent) > 1){
+
+           qtyValor.textContent = Number(qtyValor.textContent) - 1;
+
+       }
+
+   });
+
+
+
+   btnAgregar.addEventListener("click", ()=>{
+
+
+
+       const nombre = btnAgregar.dataset.producto;
+
+       const precio = Number(btnAgregar.dataset.precio);
+
+       const imagen = btnAgregar.dataset.imagen;
+
+       const cantidadSeleccionada = Number(qtyValor.textContent);
+
+
+
+       const existe = carrito.find(p=>p.nombre===nombre);
+
+
+
+       if(existe){
+
+           existe.cantidad += cantidadSeleccionada;
+
+       }else{
+
+           carrito.push({
+
+               nombre,
+
+               precio,
+
+               imagen,
+
+               cantidad: cantidadSeleccionada
+
+           });
+
+       }
+
+
+
+       localStorage.setItem("carrito", JSON.stringify(carrito));
+
+       actualizarContador();
+
+
+
+       qtyValor.textContent = 1;
+
+   });
+
+
 
 });
