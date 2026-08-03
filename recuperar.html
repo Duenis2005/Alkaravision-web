@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alkaravision | Recuperar Contraseña</title>
+
+    <link rel="stylesheet" href="css/recuperar.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Fondo -->
+
+    <div class="background">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <section class="login">
+
+        <div class="glass">
+
+            <!-- Lado Izquierdo -->
+
+            <div class="left">
+
+                <div class="logo-atom">
+
+                    <div class="orbit orbit1"></div>
+                    <div class="orbit orbit2"></div>
+                    <div class="orbit orbit3"></div>
+
+                    <img src="img/logo/logo.jpeg" alt="Logo Alkaravision">
+
+                </div>
+
+                <h2>ALKARAVISION</h2>
+
+                <p>
+
+                    Internet • Cable • Tecnología
+
+                </p>
+
+                <small>
+
+                    Recupera el acceso a tu cuenta de forma rápida y segura.
+
+                </small>
+
+            </div>
+
+            <!-- Lado Derecho -->
+
+            <div class="right">
+
+                <h1>
+
+                    Recuperar Contraseña
+
+                </h1>
+
+                <p>
+
+                    Ingresa tu correo electrónico y establece una nueva contraseña.
+
+                </p>
+
+                <form id="recuperarForm">
+
+                    <!-- Correo -->
+
+                    <div class="input">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            placeholder="Correo electrónico"
+                            required>
+
+                    </div>
+
+                    <!-- Nueva contraseña -->
+
+                    <div class="input">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="nuevaPassword"
+                            placeholder="Nueva contraseña"
+                            required>
+
+                        <i class="fa-solid fa-eye toggle-password"
+                           id="toggleNueva"></i>
+
+                    </div>
+
+                    <!-- Confirmar contraseña -->
+
+                    <div class="input">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="confirmarPassword"
+                            placeholder="Confirmar contraseña"
+                            required>
+
+                        <i class="fa-solid fa-eye toggle-password"
+                           id="toggleConfirmar"></i>
+
+                    </div>
+
+                    <!-- Botón -->
+
+                    <button type="submit">
+
+                        <i class="fa-solid fa-key"></i>
+
+                        Restablecer Contraseña
+
+                    </button>
+
+                </form>
+
+                <div class="register">
+
+                    <p>
+
+                        ¿Recordaste tu contraseña?
+
+                        <a href="login.html">
+
+                            Volver al inicio de sesión
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/recuperar.js"></script>
+
+</body>
+
+</html>

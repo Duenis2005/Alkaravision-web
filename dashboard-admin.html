@@ -1,0 +1,2528 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Administrativo | Alkaravision</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <img src="img/logo/logo.jpeg" alt="Alkaravision">
+
+        <h2>ALKARAVISION</h2>
+
+    </div>
+
+    <ul class="menu">
+
+        <li class="active" data-section="dashboard">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <span>Dashboard</span>
+
+        </li>
+
+        <li data-section="clientes">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>Clientes</span>
+
+        </li>
+
+        <li data-section="productos">
+
+            <i class="fa-solid fa-box-open"></i>
+
+            <span>Productos</span>
+
+        </li>
+
+        <li data-section="planes">
+
+            <i class="fa-solid fa-wifi"></i>
+
+            <span>Planes</span>
+
+        </li>
+
+        <li data-section="facturacion">
+
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+
+            <span>Facturación</span>
+
+        </li>
+
+        <li data-section="soporte">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <span>Soporte</span>
+
+        </li>
+        <li data-section="administradores">
+    <i class="fa-solid fa-user-shield"></i>
+    <span>Administradores</span>
+</li>
+
+        <li data-section="reportes">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>Reportes</span>
+
+        </li>
+
+        <li data-section="configuracion">
+
+            <i class="fa-solid fa-gear"></i>
+
+            <span>Configuración</span>
+
+        </li>
+
+    </ul>
+
+    <a href="#" class="logout" id="btnCerrarSesion">
+
+    <i class="fa-solid fa-right-from-bracket"></i>
+
+    <span>Cerrar Sesión</span>
+
+</a>
+</div>
+
+<div class="main">
+
+    <header>
+
+        <div class="header-left">
+
+            <h1 id="tituloPagina">
+
+                Dashboard
+
+            </h1>
+
+            <p>
+
+                Sistema Administrativo Alkaravision
+
+            </p>
+
+        </div>
+
+        <div class="header-right">
+
+            <button id="btnNotificaciones">
+
+                <i class="fa-solid fa-bell"></i>
+
+            </button>
+
+            <button id="btnModoOscuro">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <div class="admin-info">
+
+                <img src="img/logo/logo.png" alt="Administrador">
+
+                <div>
+
+                    <strong>
+
+                        Administrador
+
+                    </strong>
+
+                    <small>
+
+                        Administrador General
+
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main id="contenidoAdmin"><section id="dashboard" class="admin-section active">
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="totalClientes">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Clientes Registrados
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-wifi"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="serviciosActivos">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Servicios Activos
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-money-bill-wave"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="ingresosMes">
+
+                    L. 0.00
+
+                </h2>
+
+                <p>
+
+                    Ingresos del Mes
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-headset"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="ticketsPendientes">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Tickets Pendientes
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Últimos Clientes Registrados
+
+                </h2>
+
+            </div>
+
+            <table class="tabla-admin">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nombre</th>
+
+                        <th>Municipio</th>
+
+                        <th>Plan</th>
+
+                        <th>Estado</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaUltimosClientes">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Accesos Rápidos
+
+                </h2>
+
+            </div>
+
+            <div class="quick-actions">
+
+                <button id="nuevoCliente">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    Nuevo Cliente
+
+                </button>
+
+                <button id="nuevoProducto">
+
+                    <i class="fa-solid fa-box-open"></i>
+
+                    Nuevo Producto
+
+                </button>
+
+                <button id="nuevoPlan">
+
+                    <i class="fa-solid fa-wifi"></i>
+
+                    Nuevo Plan
+
+                </button>
+
+                <button id="nuevaFactura">
+
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                    Nueva Factura
+
+                </button>
+
+                <button id="nuevoTicket">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    Nuevo Ticket
+
+                </button>
+
+                <button id="verReportes">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Ver Reportes
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-bottom">
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Actividad Reciente
+
+                </h2>
+
+            </div>
+
+            <ul id="actividadReciente" class="activity-list">
+
+            </ul>
+
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Resumen General
+
+                </h2>
+
+            </div>
+
+            <div class="summary">
+
+                <div>
+
+                    <strong id="clientesHoy">
+
+                        0
+
+                    </strong>
+
+                    <span>
+
+                        Nuevos Clientes Hoy
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <strong id="facturasHoy">
+
+                        0
+
+                    </strong>
+
+                    <span>
+
+                        Facturas Emitidas
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <strong id="instalacionesPendientes">
+
+                        0
+
+                    </strong>
+
+                    <span>
+
+                        Instalaciones Pendientes
+
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <strong id="ticketsAbiertos">
+
+                        0
+
+                    </strong>
+
+                    <span>
+
+                        Tickets Abiertos
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section><section id="clientes" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Gestión de Clientes</h2>
+
+            <p>Administra todos los clientes registrados en Alkaravision.</p>
+
+        </div>
+
+        <button id="btnNuevoCliente" class="btn-primary">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Nuevo Cliente
+
+        </button>
+
+    </div>
+
+    <div class="panel">
+
+        <div class="toolbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="buscarCliente"
+                    placeholder="Buscar cliente...">
+
+            </div>
+
+            <select id="filtroEstado">
+
+                <option value="">Todos los estados</option>
+
+                <option value="Activo">Activo</option>
+
+                <option value="Pendiente">Pendiente</option>
+
+                <option value="Suspendido">Suspendido</option>
+
+            </select>
+
+            <select id="filtroPlan">
+
+                <option value="">Todos los planes</option>
+
+                <option>Fibra 50 Mbps</option>
+
+                <option>Fibra 100 Mbps</option>
+
+                <option>Fibra 200 Mbps</option>
+
+                <option>Fibra 300 Mbps</option>
+
+                <option>Internet + Cable</option>
+
+            </select>
+
+        </div>
+
+        <table class="tabla-admin" id="tablaClientes">
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Nombre</th>
+
+                    <th>Identidad</th>
+
+                    <th>Teléfono</th>
+
+                    <th>Municipio</th>
+
+                    <th>Plan</th>
+
+                    <th>Estado</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="clientesBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section><div id="modalCliente" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 id="tituloModalCliente">
+
+                Nuevo Cliente
+
+            </h2>
+
+            <button id="cerrarModalCliente">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Nombre Completo</label>
+
+                    <input
+                        type="text"
+                        id="nombreCliente"
+                        placeholder="Ingrese el nombre completo">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Identidad</label>
+
+                    <input
+                        type="text"
+                        id="identidadCliente"
+                        placeholder="0000-0000-00000">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Correo Electrónico</label>
+
+                    <input
+                        type="email"
+                        id="correoCliente"
+                        placeholder="correo@ejemplo.com">
+
+                </div>
+                <div class="form-group">
+
+    <label>Contraseña</label>
+
+    <input
+        type="password"
+        id="passwordCliente"
+        placeholder="Ingrese una contraseña">
+
+</div>
+
+                <div class="form-group">
+
+                    <label>Teléfono</label>
+
+                    <input
+                        type="text"
+                        id="telefonoCliente"
+                        placeholder="9999-9999">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Municipio</label>
+
+                    <select id="municipioCliente">
+
+                        <option>San Lucas</option>
+
+                        <option>Maraita</option>
+
+                        <option>Morolica</option>
+
+                        <option>Yauyupe</option>
+
+                        <option>Liure</option>
+
+                        <option>Texiguat</option>
+
+                        <option>Vado Ancho</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Plan</label>
+
+                    <select id="planCliente">
+
+                        <option>Fibra 50 Mbps</option>
+
+                        <option>Fibra 100 Mbps</option>
+
+                        <option>Fibra 200 Mbps</option>
+
+                        <option>Fibra 300 Mbps</option>
+
+                        <option>Internet + Cable</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group full">
+
+                    <label>Dirección</label>
+
+                    <textarea
+                        id="direccionCliente"
+                        rows="3"
+                        placeholder="Ingrese la dirección del cliente"></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Estado</label>
+
+                    <select id="estadoCliente">
+
+                        <option>Activo</option>
+
+                        <option>Pendiente</option>
+
+                        <option>Suspendido</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button id="guardarCliente" class="btn-primary">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar
+
+            </button>
+
+            <button id="cancelarCliente" class="btn-secondary">
+
+                <i class="fa-solid fa-ban"></i>
+
+                Cancelar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div><section id="productos" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Gestión de Productos</h2>
+
+            <p>Administra todos los productos disponibles en Alkaravision.</p>
+
+        </div>
+
+        <button id="btnNuevoProducto" class="btn-primary">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Nuevo Producto
+
+        </button>
+
+    </div>
+
+    <div class="panel">
+
+        <div class="toolbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="buscarProducto"
+                    placeholder="Buscar producto...">
+
+            </div>
+
+            <select id="filtroCategoria">
+
+                <option value="">Todas las categorías</option>
+
+                <option>Routers</option>
+
+                <option>Decodificadores</option>
+
+                <option>Cámaras</option>
+
+                <option>Accesorios</option>
+
+                <option>Antenas</option>
+
+                <option>Cables</option>
+
+            </select>
+
+            <select id="filtroStock">
+
+                <option value="">Todo el inventario</option>
+
+                <option>Disponible</option>
+
+                <option>Pocas Existencias</option>
+
+                <option>Agotado</option>
+
+            </select>
+
+        </div>
+
+        <table class="tabla-admin" id="tablaProductos">
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Imagen</th>
+
+                    <th>Producto</th>
+
+                    <th>Categoría</th>
+
+                    <th>Precio</th>
+
+                    <th>Stock</th>
+
+                    <th>Estado</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="productosBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section><div id="modalProducto" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 id="tituloModalProducto">
+
+                Nuevo Producto
+
+            </h2>
+
+            <button id="cerrarModalProducto">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Nombre del Producto</label>
+
+                    <input
+                        type="text"
+                        id="nombreProducto"
+                        placeholder="Ingrese el nombre del producto">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Categoría</label>
+
+                    <select id="categoriaProducto">
+
+                        <option>Routers</option>
+
+                        <option>Decodificadores</option>
+
+                        <option>Cámaras</option>
+
+                        <option>Accesorios</option>
+
+                        <option>Antenas</option>
+
+                        <option>Cables</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Precio (L.)</label>
+
+                    <input
+                        type="number"
+                        id="precioProducto"
+                        placeholder="0.00">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Stock</label>
+
+                    <input
+                        type="number"
+                        id="stockProducto"
+                        placeholder="Cantidad disponible">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Estado</label>
+
+                    <select id="estadoProducto">
+
+                        <option>Disponible</option>
+
+                        <option>Pocas Existencias</option>
+
+                        <option>Agotado</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Imagen del Producto</label>
+
+                    <input
+                        type="file"
+                        id="imagenProducto"
+                        accept="image/*">
+
+                </div>
+
+                <div class="form-group full">
+
+                    <label>Descripción</label>
+
+                    <textarea
+                        id="descripcionProducto"
+                        rows="4"
+                        placeholder="Descripción del producto..."></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button id="guardarProducto" class="btn-primary">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar
+
+            </button>
+
+            <button id="cancelarProducto" class="btn-secondary">
+
+                <i class="fa-solid fa-ban"></i>
+
+                Cancelar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div><section id="planes" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Gestión de Planes</h2>
+
+            <p>Administra los planes de Internet y Cable de Alkaravision.</p>
+
+        </div>
+
+        <button id="btnNuevoPlan" class="btn-primary">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Nuevo Plan
+
+        </button>
+
+    </div>
+
+    <div class="panel">
+
+        <div class="toolbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="buscarPlan"
+                    placeholder="Buscar plan...">
+
+            </div>
+
+            <select id="filtroVelocidad">
+
+                <option value="">Todas las velocidades</option>
+
+                <option>50 Mbps</option>
+
+                <option>100 Mbps</option>
+
+                <option>200 Mbps</option>
+
+                <option>300 Mbps</option>
+
+                <option>500 Mbps</option>
+
+                <option>1000 Mbps</option>
+
+            </select>
+
+            <select id="filtroEstadoPlan">
+
+                <option value="">Todos los estados</option>
+
+                <option>Activo</option>
+
+                <option>Suspendido</option>
+
+            </select>
+
+        </div>
+
+        <table class="tabla-admin" id="tablaPlanes">
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Nombre</th>
+
+                    <th>Velocidad</th>
+
+                    <th>Precio</th>
+
+                    <th>Servicios</th>
+
+                    <th>Estado</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="planesBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<div id="modalPlan" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 id="tituloModalPlan">
+
+                Nuevo Plan
+
+            </h2>
+
+            <button id="cerrarModalPlan">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Nombre del Plan</label>
+
+                    <input
+                        type="text"
+                        id="nombrePlan"
+                        placeholder="Ej. Fibra Premium">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Velocidad</label>
+
+                    <select id="velocidadPlan">
+
+                        <option>50 Mbps</option>
+
+                        <option>100 Mbps</option>
+
+                        <option>200 Mbps</option>
+
+                        <option>300 Mbps</option>
+
+                        <option>500 Mbps</option>
+
+                        <option>1000 Mbps</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Precio Mensual (L.)</label>
+
+                    <input
+                        type="number"
+                        id="precioPlan"
+                        placeholder="0.00">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Estado</label>
+
+                    <select id="estadoPlan">
+
+                        <option>Activo</option>
+
+                        <option>Suspendido</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group full">
+
+                    <label>Servicios Incluidos</label>
+
+                    <textarea
+                        id="serviciosPlan"
+                        rows="4"
+                        placeholder="Internet, Cable HD, Soporte 24/7, IP Pública, etc."></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button id="guardarPlan" class="btn-primary">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar
+
+            </button>
+
+            <button id="cancelarPlan" class="btn-secondary">
+
+                <i class="fa-solid fa-ban"></i>
+
+                Cancelar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div><section id="facturacion" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Facturación</h2>
+
+            <p>Administra las facturas y pagos de los clientes.</p>
+
+        </div>
+
+        <button id="btnNuevaFactura" class="btn-primary">
+
+            <i class="fa-solid fa-file-circle-plus"></i>
+
+            Nueva Factura
+
+        </button>
+
+    </div>
+
+    <div class="panel">
+
+        <div class="toolbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="buscarFactura"
+                    placeholder="Buscar factura...">
+
+            </div>
+
+            <select id="filtroFactura">
+
+                <option value="">Todas</option>
+
+                <option>Pagada</option>
+
+                <option>Pendiente</option>
+
+                <option>Vencida</option>
+
+            </select>
+
+        </div>
+
+        <table class="tabla-admin" id="tablaFacturas">
+
+            <thead>
+
+                <tr>
+
+                    <th># Factura</th>
+
+                    <th>Cliente</th>
+
+                    <th>Fecha</th>
+
+                    <th>Vencimiento</th>
+
+                    <th>Total</th>
+
+                    <th>Estado</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="facturasBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<div id="modalFactura" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 id="tituloModalFactura">
+
+                Nueva Factura
+
+            </h2>
+
+            <button id="cerrarModalFactura">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Cliente</label>
+
+                    <input
+                        type="text"
+                        id="clienteFactura"
+                        placeholder="Nombre del cliente">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Fecha</label>
+
+                    <input
+                        type="date"
+                        id="fechaFactura">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Fecha de Vencimiento</label>
+
+                    <input
+                        type="date"
+                        id="vencimientoFactura">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Total (L.)</label>
+
+                    <input
+                        type="number"
+                        id="totalFactura"
+                        placeholder="0.00">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Estado</label>
+
+                    <select id="estadoFactura">
+
+                        <option>Pendiente</option>
+
+                        <option>Pagada</option>
+
+                        <option>Vencida</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group full">
+
+                    <label>Observaciones</label>
+
+                    <textarea
+                        id="observacionFactura"
+                        rows="4"
+                        placeholder="Observaciones de la factura..."></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button id="guardarFactura" class="btn-primary">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar
+
+            </button>
+
+            <button id="cancelarFactura" class="btn-secondary">
+
+                <i class="fa-solid fa-ban"></i>
+
+                Cancelar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div><section id="soporte" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Soporte Técnico</h2>
+
+            <p>Gestiona las solicitudes y tickets de soporte de los clientes.</p>
+
+        </div>
+
+        <button id="btnNuevoTicket" class="btn-primary">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Nuevo Ticket
+
+        </button>
+
+    </div>
+
+    <div class="panel">
+
+        <div class="toolbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="buscarTicket"
+                    placeholder="Buscar ticket...">
+
+            </div>
+
+            <select id="filtroPrioridad">
+
+                <option value="">Todas las prioridades</option>
+
+                <option>Alta</option>
+
+                <option>Media</option>
+
+                <option>Baja</option>
+
+            </select>
+
+            <select id="filtroEstadoTicket">
+
+                <option value="">Todos los estados</option>
+
+                <option>Abierto</option>
+
+                <option>En Proceso</option>
+
+                <option>Resuelto</option>
+
+                <option>Cerrado</option>
+
+            </select>
+
+        </div>
+
+        <table class="tabla-admin" id="tablaTickets">
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Cliente</th>
+
+                    <th>Asunto</th>
+
+                    <th>Prioridad</th>
+
+                    <th>Técnico</th>
+
+                    <th>Estado</th>
+
+                    <th>Fecha</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="ticketsBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section id="administradores" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Administradores</h2>
+
+            <p>Gestión de usuarios administradores del sistema.</p>
+
+        </div>
+
+        <button class="btn-primary" id="btnNuevoAdministrador">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Nuevo Administrador
+
+        </button>
+
+    </div>
+
+    <div class="toolbar">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="buscarAdministrador"
+                placeholder="Buscar administrador..."
+            >
+
+        </div>
+
+        <select id="filtroRolAdministrador">
+
+            <option value="">Todos los roles</option>
+
+            <option value="Administrador">Administrador</option>
+
+            <option value="Supervisor">Supervisor</option>
+
+            <option value="Técnico">Técnico</option>
+
+            <option value="Cajero">Cajero</option>
+
+        </select>
+
+        <select id="filtroEstadoAdministrador">
+
+            <option value="">Todos los estados</option>
+
+            <option value="Activo">Activo</option>
+
+            <option value="Inactivo">Inactivo</option>
+
+        </select>
+
+    </div>
+
+    <div class="table-responsive">
+
+        <table class="tabla-admin">
+
+            <thead>
+
+                <tr>
+
+                    <th>#</th>
+
+                    <th>Foto</th>
+
+                    <th>Nombre</th>
+
+                    <th>Usuario</th>
+
+                    <th>Correo</th>
+
+                    <th>Teléfono</th>
+
+                    <th>Rol</th>
+
+                    <th>Estado</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="administradoresBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<div id="modalTicket" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 id="tituloModalTicket">
+
+                Nuevo Ticket
+
+            </h2>
+
+            <button id="cerrarModalTicket">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Cliente</label>
+
+                    <input
+                        type="text"
+                        id="clienteTicket"
+                        placeholder="Nombre del cliente">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Asunto</label>
+
+                    <input
+                        type="text"
+                        id="asuntoTicket"
+                        placeholder="Ej. Sin conexión a Internet">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Prioridad</label>
+
+                    <select id="prioridadTicket">
+
+                        <option>Alta</option>
+
+                        <option>Media</option>
+
+                        <option>Baja</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Técnico Asignado</label>
+
+                    <input
+                        type="text"
+                        id="tecnicoTicket"
+                        placeholder="Nombre del técnico">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Estado</label>
+
+                    <select id="estadoTicket">
+
+                        <option>Abierto</option>
+
+                        <option>En Proceso</option>
+
+                        <option>Resuelto</option>
+
+                        <option>Cerrado</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Fecha</label>
+
+                    <input
+                        type="date"
+                        id="fechaTicket">
+
+                </div>
+
+                <div class="form-group full">
+
+                    <label>Descripción del Problema</label>
+
+                    <textarea
+                        id="descripcionTicket"
+                        rows="5"
+                        placeholder="Describe el problema reportado por el cliente..."></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button id="guardarTicket" class="btn-primary">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar
+
+            </button>
+
+            <button id="cancelarTicket" class="btn-secondary">
+
+                <i class="fa-solid fa-ban"></i>
+
+                Cancelar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="modalAdministrador" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2 id="tituloModalAdministrador">
+
+                Nuevo Administrador
+
+            </h2>
+
+            <button id="cerrarModalAdministrador">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="form-grid"><div class="form-group">
+
+    <label>Fotografía</label>
+
+    <input
+        type="file"
+        id="fotoAdministrador"
+        accept="image/*">
+
+</div>
+
+<div class="form-group">
+
+    <label>Nombre Completo</label>
+
+    <input
+        type="text"
+        id="nombreAdministrador"
+        placeholder="Ingrese el nombre completo">
+
+</div>
+
+<div class="form-group">
+
+    <label>Usuario</label>
+
+    <input
+        type="text"
+        id="usuarioAdministrador"
+        placeholder="Nombre de usuario">
+
+</div>
+
+<div class="form-group">
+
+    <label>Correo Electrónico</label>
+
+    <input
+        type="email"
+        id="correoAdministrador"
+        placeholder="correo@empresa.com">
+
+</div>
+
+<div class="form-group">
+
+    <label>Teléfono</label>
+
+    <input
+        type="text"
+        id="telefonoAdministrador"
+        placeholder="9999-9999">
+
+</div>
+
+<div class="form-group">
+
+    <label>Contraseña</label>
+
+    <div class="password-box">
+
+        <input
+            type="password"
+            id="passwordAdministrador"
+            placeholder="********">
+
+        <button
+            type="button"
+            id="mostrarPasswordAdministrador">
+
+            <i class="fa-solid fa-eye"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+<div class="form-group">
+
+    <label>Confirmar Contraseña</label>
+
+    <input
+        type="password"
+        id="confirmarPasswordAdministrador"
+        placeholder="Repita la contraseña">
+
+</div>
+
+<div class="form-group">
+
+    <label>Rol</label>
+
+    <select id="rolAdministrador">
+
+        <option value="Administrador">Administrador</option>
+
+        <option value="Supervisor">Supervisor</option>
+
+        <option value="Técnico">Técnico</option>
+
+        <option value="Cajero">Cajero</option>
+
+    </select>
+
+</div>
+
+<div class="form-group">
+
+    <label>Estado</label>
+
+    <select id="estadoAdministrador">
+
+        <option value="Activo">Activo</option>
+
+        <option value="Inactivo">Inactivo</option>
+
+    </select>
+
+</div>            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button
+                id="guardarAdministrador"
+                class="btn-primary">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar
+
+            </button>
+
+            <button
+                id="cancelarAdministrador"
+                class="btn-secondary">
+
+                <i class="fa-solid fa-ban"></i>
+
+                Cancelar
+
+            </button>
+
+        </div>
+            </div>
+
+</div>
+
+
+
+
+<section id="reportes" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Reportes</h2>
+
+            <p>Consulta estadísticas y genera reportes del sistema.</p>
+
+        </div>
+
+        <div class="section-buttons">
+
+            <button id="btnExportarPDF" class="btn-primary">
+
+                <i class="fa-solid fa-file-pdf"></i>
+
+                Exportar PDF
+
+            </button>
+
+            <button id="btnExportarExcel" class="btn-secondary">
+
+                <i class="fa-solid fa-file-excel"></i>
+
+                Exportar Excel
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="reporteClientes">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Clientes Registrados
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-money-bill-wave"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="reporteIngresos">
+
+                    L. 0.00
+
+                </h2>
+
+                <p>
+
+                    Ingresos Totales
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="reporteFacturas">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Facturas Emitidas
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">
+
+                <i class="fa-solid fa-headset"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <h2 id="reporteTickets">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Tickets Atendidos
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Resumen de Reportes
+
+                </h2>
+
+            </div>
+
+            <table class="tabla-admin">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Reporte</th>
+
+                        <th>Resultado</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Total de Clientes</td>
+
+                        <td id="totalClientesReporte">0</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Productos Registrados</td>
+
+                        <td id="totalProductosReporte">0</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Planes Activos</td>
+
+                        <td id="totalPlanesReporte">0</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Facturas Pagadas</td>
+
+                        <td id="facturasPagadasReporte">0</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Tickets Resueltos</td>
+
+                        <td id="ticketsResueltosReporte">0</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Acciones
+
+                </h2>
+
+            </div>
+
+            <div class="quick-actions">
+
+                <button id="btnReporteClientes">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    Reporte de Clientes
+
+                </button>
+
+                <button id="btnReporteProductos">
+
+                    <i class="fa-solid fa-box-open"></i>
+
+                    Reporte de Productos
+
+                </button>
+
+                <button id="btnReportePlanes">
+
+                    <i class="fa-solid fa-wifi"></i>
+
+                    Reporte de Planes
+
+                </button>
+
+                <button id="btnReporteFacturas">
+
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                    Reporte de Facturación
+
+                </button>
+
+                <button id="btnReporteTickets">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    Reporte de Soporte
+
+                </button>
+
+                <button id="btnImprimirReporte">
+
+                    <i class="fa-solid fa-print"></i>
+
+                    Imprimir Reporte
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section><section id="configuracion" class="admin-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Configuración del Sistema</h2>
+
+            <p>Administra la información general de Alkaravision y las preferencias del sistema.</p>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Información de la Empresa
+
+                </h2>
+
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Nombre de la Empresa</label>
+
+                    <input
+                        type="text"
+                        id="empresaNombre"
+                        value="Alkaravision">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Correo Electrónico</label>
+
+                    <input
+                        type="email"
+                        id="empresaCorreo"
+                        placeholder="correo@alkaravision.com">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Teléfono</label>
+
+                    <input
+                        type="text"
+                        id="empresaTelefono"
+                        placeholder="0000-0000">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Sitio Web</label>
+
+                    <input
+                        type="text"
+                        id="empresaWeb"
+                        placeholder="www.alkaravision.com">
+
+                </div>
+
+                <div class="form-group full">
+
+                    <label>Dirección</label>
+
+                    <textarea
+                        id="empresaDireccion"
+                        rows="3"
+                        placeholder="Dirección de la empresa"></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Perfil del Administrador
+
+                </h2>
+
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Nombre</label>
+
+                    <input
+                        type="text"
+                        id="adminNombre"
+                        value="Administrador">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Correo</label>
+
+                    <input
+                        type="email"
+                        id="adminCorreo"
+                        placeholder="admin@alkaravision.com">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Usuario</label>
+
+                    <input
+                        type="text"
+                        id="adminUsuario"
+                        value="admin">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Nueva Contraseña</label>
+
+                    <input
+                        type="password"
+                        id="adminPassword">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Preferencias
+
+                </h2>
+
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Idioma</label>
+
+                    <select id="idiomaSistema">
+
+                        <option>Español</option>
+
+                        <option>English</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Tema</label>
+
+                    <select id="temaSistema">
+
+                        <option>Claro</option>
+
+                        <option>Oscuro</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Zona Horaria</label>
+
+                    <select id="zonaHoraria">
+
+                        <option>América/Tegucigalpa</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-header">
+
+                <h2>
+
+                    Acciones del Sistema
+
+                </h2>
+
+            </div>
+
+            <div class="quick-actions">
+
+                <button id="guardarConfiguracion">
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Guardar Configuración
+
+                </button>
+
+                <button id="restaurarSistema">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    Restaurar Valores
+
+                </button>
+
+                <button id="respaldarSistema">
+
+                    <i class="fa-solid fa-database"></i>
+
+                    Crear Respaldo
+
+                </button>
+
+                <button id="cerrarSesionSistema">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Cerrar Sesión
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section><footer class="admin-footer">
+
+    <p>
+
+        © 2026 Alkaravision | Sistema Administrativo | Todos los derechos reservados.
+
+    </p>
+
+</footer>
+
+</main>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>

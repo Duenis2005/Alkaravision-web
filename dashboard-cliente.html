@@ -1,0 +1,2294 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Alkaravision</title>
+
+    <link rel="stylesheet" href="css/cliente.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <img src="img/logo/logo.jpeg" alt="Alkaravision">
+
+        <h2>ALKARAVISION</h2>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li class="active" data-section="inicio">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Inicio</span>
+
+            </li>
+
+            <li data-section="perfil">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>Mi Perfil</span>
+
+            </li>
+
+            <li data-section="servicio">
+
+                <i class="fa-solid fa-wifi"></i>
+
+                <span>Mi Servicio</span>
+
+            </li>
+
+            <li data-section="facturas">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                <span>Facturas</span>
+
+            </li>
+
+            <li data-section="pagos">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                <span>Pagos</span>
+
+            </li>
+
+            <li data-section="soporte">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <span>Soporte</span>
+
+            </li>
+
+            <li data-section="notificaciones">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <span>Notificaciones</span>
+
+            </li>
+
+            <li data-section="configuracion">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>Configuración</span>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <div class="sidebar-footer">
+
+        <button id="cerrarSesion">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Cerrar Sesión</span>
+
+        </button>
+
+    </div>
+
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<div class="contenido">
+
+<header class="top-header">
+
+    <button id="btnMenu" class="btn-menu">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </button>
+
+    <div class="header-left">
+
+        <h1 id="saludo">
+
+            Buenos días 👋
+
+        </h1>
+
+        <p>
+
+            Bienvenido a Mi Alkaravision
+
+        </p>
+
+    </div>
+
+    <div class="header-right">
+
+        <div class="fecha">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <span id="fechaActual">
+
+                15 de Julio de 2026
+
+            </span>
+
+        </div>
+
+        <button class="header-btn" id="btnNotificaciones">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <span class="contador" id="contadorNotificaciones">
+
+                3
+
+            </span>
+
+        </button>
+
+        <button class="header-btn" id="btnModoOscuro">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+        <div class="usuario">
+
+            <img
+                id="fotoMini"
+                src="img/logo/logo.jpeg"
+                alt="Cliente">
+
+            <div>
+
+                <strong id="nombreCliente">
+
+                    Cliente
+
+                </strong>
+
+                <small>
+
+                    Cliente Premium
+
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<section id="inicio" class="seccion active">
+
+    <section class="banner">
+
+        <div class="banner-info">
+
+            <span class="tag">
+
+                MI ALKARAVISION
+
+            </span>
+
+            <h2>
+
+                Administra todos tus servicios desde un solo lugar
+
+            </h2>
+
+            <p>
+
+                Consulta tu plan, paga tus facturas, reporta fallas y mantente informado sobre tu servicio de Internet y Cable.
+
+            </p>
+
+            <div class="banner-buttons">
+
+                <button id="btnPagar">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                    Pagar Factura
+
+                </button>
+
+                <button id="btnSoporte">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    Soporte
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="banner-image">
+
+            <img src="img/logo/logo.jpeg" alt="Alkaravision">
+
+        </div>
+
+    </section>
+
+    <section class="dashboard-resumen">
+
+        <div class="card-resumen">
+
+            <div class="icono blue">
+
+                <i class="fa-solid fa-wifi"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <span>
+
+                    Mi Plan
+
+                </span>
+
+                <h3 id="planCliente">
+
+                    Fibra Óptica 300 Mbps
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="card-resumen">
+
+            <div class="icono green">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <span>
+
+                    Estado
+
+                </span>
+
+                <h3 id="estadoCliente">
+
+                    Activo
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="card-resumen">
+
+            <div class="icono orange">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <span>
+
+                    Factura Pendiente
+
+                </span>
+
+                <h3>
+
+                    L. 850.00
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="card-resumen">
+
+            <div class="icono purple">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+            </div>
+
+            <div class="card-info">
+
+                <span>
+
+                    Próximo Pago
+
+                </span>
+
+                <h3>
+
+                    15 Agosto 2026
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="acciones-rapidas">
+
+        <div class="titulo-seccion">
+
+            <h2>
+
+                Acciones Rápidas
+
+            </h2>
+
+            <p>
+
+                Accede rápidamente a las funciones más utilizadas.
+
+            </p>
+
+        </div>
+
+        <div class="acciones-grid">
+
+            <div class="accion-card" id="accionPagar">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                <h3>
+
+                    Pagar Factura
+
+                </h3>
+
+                <p>
+
+                    Realiza el pago de tu factura en línea.
+
+                </p>
+
+            </div>
+
+            <div class="accion-card" id="accionFacturas">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                <h3>
+
+                    Mis Facturas
+
+                </h3>
+
+                <p>
+
+                    Consulta y descarga tu historial de facturas.
+
+                </p>
+
+            </div>
+
+            <div class="accion-card" id="accionSoporte">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>
+
+                    Soporte Técnico
+
+                </h3>
+
+                <p>
+
+                    Reporta una falla o solicita ayuda.
+
+                </p>
+
+            </div>
+
+            <div class="accion-card" id="accionPlan">
+
+                <i class="fa-solid fa-wifi"></i>
+
+                <h3>
+
+                    Cambiar Plan
+
+                </h3>
+
+                <p>
+
+                    Solicita un cambio de velocidad o paquete.
+
+                </p>
+
+            </div>
+
+            <div class="accion-card" id="accionCobertura">
+
+                <i class="fa-solid fa-map-location-dot"></i>
+
+                <h3>
+
+                    Cobertura
+
+                </h3>
+
+                <p>
+
+                    Consulta las zonas donde ofrecemos servicio.
+
+                </p>
+
+            </div>
+
+            <div class="accion-card" id="accionContacto">
+
+                <i class="fa-solid fa-comments"></i>
+
+                <h3>
+
+                    Contáctanos
+
+                </h3>
+
+                <p>
+
+                    Comunícate con nuestro equipo de atención.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="ultimos-avisos">
+
+        <div class="titulo-seccion">
+
+            <h2>
+
+                Últimos Avisos
+
+            </h2>
+
+            <p>
+
+                Información importante sobre tu servicio.
+
+            </p>
+
+        </div>
+
+        <div class="avisos">
+
+            <div class="aviso">
+
+                <div class="aviso-icon success">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                </div>
+
+                <div class="aviso-info">
+
+                    <h3>
+
+                        Servicio Activo
+
+                    </h3>
+
+                    <p>
+
+                        Tu conexión de Internet funciona correctamente.
+
+                    </p>
+
+                    <small>
+
+                        Hace unos minutos
+
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="aviso">
+
+                <div class="aviso-icon warning">
+
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                </div>
+
+                <div class="aviso-info">
+
+                    <h3>
+
+                        Factura Pendiente
+
+                    </h3>
+
+                    <p>
+
+                        Tu factura vence el 15 de agosto de 2026.
+
+                    </p>
+
+                    <small>
+
+                        Recordatorio
+
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="aviso">
+
+                <div class="aviso-icon info">
+
+                    <i class="fa-solid fa-bullhorn"></i>
+
+                </div>
+
+                <div class="aviso-info">
+
+                    <h3>
+
+                        Nueva Promoción
+
+                    </h3>
+
+                    <p>
+
+                        Mejora tu plan a 500 Mbps con un descuento exclusivo.
+
+                    </p>
+
+                    <small>
+
+                        Promoción vigente
+
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+<section id="perfil" class="seccion">
+
+    <div class="perfil-header">
+
+        <div class="perfil-portada">
+
+            <img
+                id="portadaCliente"
+                src="img/cobertura/cobertura.png"
+                alt="Portada">
+
+            <button id="btnCambiarPortada">
+
+                <i class="fa-solid fa-camera"></i>
+
+                Cambiar Portada
+
+            </button>
+
+            <input
+                type="file"
+                id="subirPortada"
+                accept="image/*"
+                hidden>
+
+        </div>
+
+    </div>
+
+    <div class="perfil-principal">
+
+        <div class="perfil-foto">
+
+            <img
+                id="fotoCliente"
+                src="img/logo/logo.jpeg"
+                alt="Cliente">
+
+            <button id="btnCambiarFoto">
+
+                <i class="fa-solid fa-camera"></i>
+
+            </button>
+
+            <input
+                type="file"
+                id="subirFoto"
+                accept="image/*"
+                hidden>
+
+        </div>
+
+        <div class="perfil-nombre">
+
+            <h2 id="nombrePerfil">
+
+                Cliente
+
+            </h2>
+
+            <span>
+
+                Cliente Premium
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="perfil-grid">
+
+        <div class="perfil-card">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+
+                <span>
+
+                    Correo Electrónico
+
+                </span>
+
+                <h3 id="correoPerfil">
+
+                    cliente@alkaravision.com
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="perfil-card">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+
+                <span>
+
+                    Teléfono
+
+                </span>
+
+                <h3 id="telefonoPerfil">
+
+                    9999-9999
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="perfil-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+
+                <span>
+
+                    Municipio
+
+                </span>
+
+                <h3 id="municipioPerfil">
+
+                    Tegucigalpa
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="perfil-card">
+
+            <i class="fa-solid fa-house"></i>
+
+            <div>
+
+                <span>
+
+                    Dirección
+
+                </span>
+
+                <h3 id="direccionPerfil">
+
+                    Colonia Centroamérica
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="perfil-card">
+
+            <i class="fa-solid fa-id-card"></i>
+
+            <div>
+
+                <span>
+
+                    Número de Identidad
+
+                </span>
+
+                <h3 id="identidadPerfil">
+
+                    0000-0000-00000
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="perfil-card">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <div>
+
+                <span>
+
+                    Cliente desde
+
+                </span>
+
+                <h3 id="fechaRegistro">
+
+                    Julio 2026
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="perfil-botones">
+
+        <button id="btnEditarPerfil">
+
+            <i class="fa-solid fa-user-pen"></i>
+
+            Editar Perfil
+
+        </button>
+
+        <button id="btnPasswordPerfil">
+
+            <i class="fa-solid fa-lock"></i>
+
+            Cambiar Contraseña
+
+        </button>
+
+    </div>
+
+</section>
+<section id="servicio" class="seccion">
+
+    <div class="titulo-seccion">
+
+        <div>
+
+            <h2>
+
+                Mi Servicio
+
+            </h2>
+
+            <p>
+
+                Consulta el estado y la información de tu servicio contratado.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="servicio-grid">
+
+        <div class="servicio-card">
+
+            <i class="fa-solid fa-wifi"></i>
+
+            <span>
+
+                Plan Contratado
+
+            </span>
+
+            <h3 id="planServicio">
+
+                Fibra Óptica 300 Mbps
+
+            </h3>
+
+        </div>
+
+        <div class="servicio-card">
+
+            <i class="fa-solid fa-gauge-high"></i>
+
+            <span>
+
+                Velocidad
+
+            </span>
+
+            <h3 id="velocidadServicio">
+
+                300 Mbps
+
+            </h3>
+
+        </div>
+
+        <div class="servicio-card">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <span>
+
+                Estado
+
+            </span>
+
+            <h3 id="estadoServicio">
+
+                Activo
+
+            </h3>
+
+        </div>
+
+        <div class="servicio-card">
+
+            <i class="fa-solid fa-signal"></i>
+
+            <span>
+
+                Calidad de Señal
+
+            </span>
+
+            <h3>
+
+                Excelente
+
+            </h3>
+
+        </div>
+
+    </div>
+
+    <div class="servicio-detalles">
+
+        <div class="detalle-servicio">
+
+            <i class="fa-solid fa-globe"></i>
+
+            <div>
+
+                <span>
+
+                    Dirección IP
+
+                </span>
+
+                <h3 id="ipServicio">
+
+                    192.168.1.100
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="detalle-servicio">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+
+                <span>
+
+                    Dirección de Instalación
+
+                </span>
+
+                <h3 id="direccionServicio">
+
+                    Colonia Centroamérica
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="detalle-servicio">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <div>
+
+                <span>
+
+                    Fecha de Instalación
+
+                </span>
+
+                <h3 id="instalacionServicio">
+
+                    15 Julio 2026
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <div class="detalle-servicio">
+
+            <i class="fa-solid fa-router"></i>
+
+            <div>
+
+                <span>
+
+                    Equipo Instalado
+
+                </span>
+
+                <h3 id="routerServicio">
+
+                    Router WiFi 6 Dual Band
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="servicio-acciones">
+
+        <button id="btnCambiarPlan">
+
+            <i class="fa-solid fa-arrow-up-right-dots"></i>
+
+            Solicitar Cambio de Plan
+
+        </button>
+
+        <button id="btnReiniciarRouter">
+
+            <i class="fa-solid fa-rotate-right"></i>
+
+            Reiniciar Router
+
+        </button>
+
+    </div>
+
+</section>
+<section id="facturas" class="seccion">
+
+    <div class="titulo-seccion">
+
+        <div>
+
+            <h2>
+
+                Mis Facturas
+
+            </h2>
+
+            <p>
+
+                Consulta, descarga y administra tus facturas.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="facturas-resumen">
+
+        <div class="factura-resumen-card">
+
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+
+            <span>
+
+                Facturas Pendientes
+
+            </span>
+
+            <h2>
+
+                1
+
+            </h2>
+
+        </div>
+
+        <div class="factura-resumen-card">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <span>
+
+                Facturas Pagadas
+
+            </span>
+
+            <h2>
+
+                12
+
+            </h2>
+
+        </div>
+
+        <div class="factura-resumen-card">
+
+            <i class="fa-solid fa-money-bill-wave"></i>
+
+            <span>
+
+                Total Pendiente
+
+            </span>
+
+            <h2>
+
+                L. 850.00
+
+            </h2>
+
+        </div>
+
+    </div>
+
+    <div class="tabla-facturas">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th># Factura</th>
+
+                    <th>Fecha</th>
+
+                    <th>Vencimiento</th>
+
+                    <th>Monto</th>
+
+                    <th>Estado</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>FAC-000125</td>
+
+                    <td>01/07/2026</td>
+
+                    <td>15/07/2026</td>
+
+                    <td>L. 850.00</td>
+
+                    <td>
+
+                        <span class="estado pendiente">
+
+                            Pendiente
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-pagar">
+
+                            <i class="fa-solid fa-credit-card"></i>
+
+                        </button>
+
+                        <button class="btn-pdf">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>FAC-000124</td>
+
+                    <td>01/06/2026</td>
+
+                    <td>15/06/2026</td>
+
+                    <td>L. 850.00</td>
+
+                    <td>
+
+                        <span class="estado pagada">
+
+                            Pagada
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-pdf">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>FAC-000123</td>
+
+                    <td>01/05/2026</td>
+
+                    <td>15/05/2026</td>
+
+                    <td>L. 850.00</td>
+
+                    <td>
+
+                        <span class="estado pagada">
+
+                            Pagada
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-pdf">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>FAC-000122</td>
+
+                    <td>01/04/2026</td>
+
+                    <td>15/04/2026</td>
+
+                    <td>L. 850.00</td>
+
+                    <td>
+
+                        <span class="estado pagada">
+
+                            Pagada
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-pdf">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<section id="pagos" class="seccion">
+
+    <div class="titulo-seccion">
+
+        <div>
+
+            <h2>
+
+                Mis Pagos
+
+            </h2>
+
+            <p>
+
+                Realiza pagos y consulta el historial de tus transacciones.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="pagos-grid">
+
+        <div class="metodos-pago">
+
+            <h3>
+
+                Métodos de Pago
+
+            </h3>
+
+            <div class="metodo">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                <span>
+
+                    Tarjeta de Crédito / Débito
+
+                </span>
+
+            </div>
+
+            <div class="metodo">
+
+                <i class="fa-solid fa-building-columns"></i>
+
+                <span>
+
+                    Transferencia Bancaria
+
+                </span>
+
+            </div>
+
+            <div class="metodo">
+
+                <i class="fa-solid fa-money-bill-wave"></i>
+
+                <span>
+
+                    Pago en Agencia
+
+                </span>
+
+            </div>
+
+            <div class="metodo">
+
+                <i class="fa-brands fa-paypal"></i>
+
+                <span>
+
+                    PayPal
+
+                </span>
+
+            </div>
+
+            <button class="btn-pagar-ahora" id="btnPagarAhora">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                Pagar Ahora
+
+            </button>
+
+        </div>
+
+        <div class="historial-pagos">
+
+            <h3>
+
+                Historial de Pagos
+
+            </h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Fecha</th>
+
+                        <th>Monto</th>
+
+                        <th>Método</th>
+
+                        <th>Estado</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>15/07/2026</td>
+
+                        <td>L. 850.00</td>
+
+                        <td>Tarjeta</td>
+
+                        <td>
+
+                            <span class="estado pagada">
+
+                                Aprobado
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>15/06/2026</td>
+
+                        <td>L. 850.00</td>
+
+                        <td>Transferencia</td>
+
+                        <td>
+
+                            <span class="estado pagada">
+
+                                Aprobado
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>15/05/2026</td>
+
+                        <td>L. 850.00</td>
+
+                        <td>Agencia</td>
+
+                        <td>
+
+                            <span class="estado pagada">
+
+                                Aprobado
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>15/04/2026</td>
+
+                        <td>L. 850.00</td>
+
+                        <td>PayPal</td>
+
+                        <td>
+
+                            <span class="estado pagada">
+
+                                Aprobado
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="soporte" class="seccion">
+
+    <div class="titulo-seccion">
+
+        <div>
+
+            <h2>
+
+                Centro de Soporte
+
+            </h2>
+
+            <p>
+
+                Estamos disponibles para ayudarte con cualquier inconveniente relacionado con tu servicio.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="soporte-grid">
+
+        <div class="soporte-card">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            <h3>
+
+                Reportar Falla
+
+            </h3>
+
+            <p>
+
+                Reporta problemas con tu servicio de Internet o Cable.
+
+            </p>
+
+            <button id="btnReportarFalla">
+
+                Reportar
+
+            </button>
+
+        </div>
+
+        <div class="soporte-card">
+
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+            <h3>
+
+                Solicitar Visita
+
+            </h3>
+
+            <p>
+
+                Agenda una visita técnica a tu domicilio.
+
+            </p>
+
+            <button id="btnVisitaTecnica">
+
+                Solicitar
+
+            </button>
+
+        </div>
+
+        <div class="soporte-card">
+
+            <i class="fa-solid fa-ticket"></i>
+
+            <h3>
+
+                Mis Tickets
+
+            </h3>
+
+            <p>
+
+                Consulta el estado de tus solicitudes de soporte.
+
+            </p>
+
+            <button id="btnTickets">
+
+                Ver Tickets
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="contacto-soporte">
+
+        <h3>
+
+            Canales de Atención
+
+        </h3>
+
+        <div class="contacto-grid">
+
+            <div class="contacto-card">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h4>
+
+                    Teléfono
+
+                </h4>
+
+                <p>
+
+                    +504 2222-0000
+
+                </p>
+
+            </div>
+
+            <div class="contacto-card">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <h4>
+
+                    WhatsApp
+
+                </h4>
+
+                <p>
+
+                    +504 9999-9999
+
+                </p>
+
+            </div>
+
+            <div class="contacto-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h4>
+
+                    Correo
+
+                </h4>
+
+                <p>
+
+                    soporte@alkaravision.com
+
+                </p>
+
+            </div>
+
+            <div class="contacto-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h4>
+
+                    Horario
+
+                </h4>
+
+                <p>
+
+                    Lunes a Domingo<br>
+
+                    7:00 AM - 9:00 PM
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="faq-soporte">
+
+        <h3>
+
+            Preguntas Frecuentes
+
+        </h3>
+
+        <div class="faq-item">
+
+            <h4>
+
+                ¿Qué hago si no tengo Internet?
+
+            </h4>
+
+            <p>
+
+                Reinicia tu router. Si el problema continúa, utiliza la opción <strong>Reportar Falla</strong> para generar un ticket de soporte.
+
+            </p>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h4>
+
+                ¿Cuánto tarda una visita técnica?
+
+            </h4>
+
+            <p>
+
+                Generalmente entre 24 y 48 horas, dependiendo de la disponibilidad de nuestros técnicos.
+
+            </p>
+
+        </div>
+
+        <div class="faq-item">
+
+            <h4>
+
+                ¿Puedo cambiar mi plan en cualquier momento?
+
+            </h4>
+
+            <p>
+
+                Sí. Puedes solicitar el cambio desde la sección <strong>Mi Servicio</strong> y nuestro equipo procesará tu solicitud.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="notificaciones" class="seccion">
+
+    <div class="titulo-seccion">
+
+        <div>
+
+            <h2>
+
+                Centro de Notificaciones
+
+            </h2>
+
+            <p>
+
+                Mantente informado sobre tu cuenta y tu servicio.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="notificaciones-lista">
+
+        <div class="notificacion-card importante">
+
+            <button class="eliminar-notificacion">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <div class="notificacion-icon">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+            </div>
+
+            <div class="notificacion-info">
+
+                <h3>
+
+                    Factura pendiente
+
+                </h3>
+
+                <p>
+
+                    Tu factura vence el 15 de julio de 2026.
+
+                </p>
+
+                <small>
+
+                    Hace 2 horas
+
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="notificacion-card">
+
+            <button class="eliminar-notificacion">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <div class="notificacion-icon">
+
+                <i class="fa-solid fa-bullhorn"></i>
+
+            </div>
+
+            <div class="notificacion-info">
+
+                <h3>
+
+                    Nueva Promoción
+
+                </h3>
+
+                <p>
+
+                    Cambia a 500 Mbps con un descuento exclusivo.
+
+                </p>
+
+                <small>
+
+                    Hace 1 día
+
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="notificacion-card">
+
+            <button class="eliminar-notificacion">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <div class="notificacion-icon">
+
+                <i class="fa-solid fa-wrench"></i>
+
+            </div>
+
+            <div class="notificacion-info">
+
+                <h3>
+
+                    Mantenimiento Programado
+
+                </h3>
+
+                <p>
+
+                    El servicio tendrá mantenimiento el domingo de 1:00 AM a 3:00 AM.
+
+                </p>
+
+                <small>
+
+                    Hace 3 días
+
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="notificacion-card">
+
+            <button class="eliminar-notificacion">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <div class="notificacion-icon">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <div class="notificacion-info">
+
+                <h3>
+
+                    Pago Recibido
+
+                </h3>
+
+                <p>
+
+                    Tu último pago fue registrado correctamente.
+
+                </p>
+
+                <small>
+
+                    Hace 5 días
+
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="acciones-notificaciones">
+
+        <button id="btnLimpiarNotificaciones">
+
+            <i class="fa-solid fa-trash"></i>
+
+            Eliminar todas
+
+        </button>
+
+    </div>
+
+</section>
+<section id="configuracion" class="seccion">
+
+    <div class="titulo-seccion">
+
+        <div>
+
+            <h2>
+
+                Configuración
+
+            </h2>
+
+            <p>
+
+                Personaliza tu cuenta y la forma en que utilizas el portal.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="configuracion-grid">
+
+        <div class="config-card">
+
+            <h3>
+
+                Información Personal
+
+            </h3>
+
+            <p>
+
+                Actualiza tu nombre, teléfono y dirección.
+
+            </p>
+
+            <button id="btnEditarDatos">
+
+                <i class="fa-solid fa-user-pen"></i>
+
+                Editar Información
+
+            </button>
+
+            <div class="perfil-aviso">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>
+
+                    El correo electrónico y el número de identidad son datos de seguridad y no pueden modificarse desde este portal.
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="config-card">
+
+            <h3>
+
+                Seguridad
+
+            </h3>
+
+            <p>
+
+                Cambia tu contraseña para mantener protegida tu cuenta.
+
+            </p>
+
+            <button id="btnPassword">
+
+                <i class="fa-solid fa-lock"></i>
+
+                Cambiar Contraseña
+
+            </button>
+
+        </div>
+
+        <div class="config-card">
+
+            <h3>
+
+                Apariencia
+
+            </h3>
+
+            <p>
+
+                Activa o desactiva el modo oscuro del portal.
+
+            </p>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="modoOscuro">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="config-card">
+
+            <h3>
+
+                Notificaciones
+
+            </h3>
+
+            <p>
+
+                Recibe avisos sobre pagos, promociones y mantenimientos.
+
+            </p>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="activarNotificaciones"
+                    checked>
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="config-card">
+
+            <h3>
+
+                Idioma
+
+            </h3>
+
+            <p>
+
+                Selecciona el idioma del portal.
+
+            </p>
+
+            <select id="idioma">
+
+                <option value="es">
+
+                    Español
+
+                </option>
+
+                <option value="en">
+
+                    English
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="config-card cerrar-sesion">
+
+            <h3>
+
+                Cerrar Sesión
+
+            </h3>
+
+            <p>
+
+                Finaliza tu sesión de forma segura.
+
+            </p>
+
+            <button id="btnCerrarSesion">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Cerrar Sesión
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<div class="modal" id="modalPerfil">
+
+    <div class="modal-contenido">
+
+        <div class="modal-header">
+
+            <h2>
+
+                Editar Información
+
+            </h2>
+
+            <button id="cerrarModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="campo">
+
+                <label>Nombre Completo</label>
+
+                <input type="text" id="editNombre">
+
+            </div>
+
+            <div class="campo">
+
+                <label>Teléfono</label>
+
+                <input type="text" id="editTelefono">
+
+            </div>
+
+            <div class="campo">
+
+                <label>Municipio</label>
+
+                <input type="text" id="editMunicipio">
+
+            </div>
+
+            <div class="campo">
+
+                <label>Dirección</label>
+
+                <input type="text" id="editDireccion">
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button class="btn-cancelar" id="cancelarModal">
+
+                Cancelar
+
+            </button>
+
+            <button class="btn-guardar" id="guardarPerfil">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Guardar Cambios
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="modal" id="modalPassword">
+
+    <div class="modal-contenido">
+
+        <div class="modal-header">
+
+            <h2>
+
+                Cambiar Contraseña
+
+            </h2>
+
+            <button id="cerrarPassword">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="campo">
+
+                <label>Nueva Contraseña</label>
+
+                <input
+                    type="password"
+                    id="nuevaPassword"
+                    placeholder="Ingrese la nueva contraseña">
+
+            </div>
+
+            <div class="campo">
+
+                <label>Confirmar Contraseña</label>
+
+                <input
+                    type="password"
+                    id="confirmarPassword"
+                    placeholder="Confirme la contraseña">
+
+            </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+            <button class="btn-cancelar" id="cancelarPassword">
+
+                Cancelar
+
+            </button>
+
+            <button class="btn-guardar" id="guardarPassword">
+
+                Guardar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="js/cliente.js"></script>
+
+</body>
+
+</html>

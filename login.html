@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alkaravision | Iniciar Sesión</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<section class="login">
+
+    <div class="glass">
+
+        <!-- LADO IZQUIERDO -->
+
+        <div class="left">
+
+            <div class="logo-atom">
+
+                <div class="orbit orbit1"></div>
+                <div class="orbit orbit2"></div>
+                <div class="orbit orbit3"></div>
+
+                <img src="img/logo/logo.jpeg" alt="Logo Alkaravision">
+
+            </div>
+
+            <h2>ALKARAVISION</h2>
+
+            <p>
+
+                Internet • Cable • Tecnología
+
+            </p>
+
+            <small>
+
+                Conectando hogares y empresas con tecnología de última generación.
+
+            </small>
+
+        </div>
+
+        <!-- LADO DERECHO -->
+
+        <div class="right">
+
+            <h1>
+
+                Bienvenido
+
+            </h1>
+
+            <p>
+
+                Inicia sesión para acceder a tu cuenta.
+
+            </p>
+
+            <form id="loginForm">
+
+                <!-- CORREO -->
+
+                <div class="input">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        placeholder="Correo electrónico"
+                        required>
+
+                </div>
+
+                <!-- CONTRASEÑA -->
+
+                <div class="input">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Contraseña"
+                        required>
+
+                    <i class="fa-solid fa-eye toggle-password"
+                       id="togglePassword"></i>
+
+                </div>
+
+                <!-- OPCIONES -->
+
+                <div class="options">
+
+                    <label>
+
+                        <input type="checkbox" id="recordarme">
+
+                        Recordarme
+
+                    </label>
+
+                    <a href="recuperar.html">
+
+                        ¿Olvidaste tu contraseña?
+
+                    </a>
+
+                </div>
+
+                <!-- BOTÓN -->
+
+                <button type="submit">
+
+                    <i class="fa-solid fa-right-to-bracket"></i>
+
+                    Iniciar Sesión
+
+                </button>
+
+            </form>
+
+            <!-- REGISTRO -->
+
+            <div class="register">
+
+                <p>
+
+                    ¿No tienes una cuenta?
+
+                    <a href="registro.html">
+
+                        Crear cuenta
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+    <div id="toastLogin"></div>
+
+</section>
+
+<script src="js/login.js"></script>
+
+</body>
+
+</html>

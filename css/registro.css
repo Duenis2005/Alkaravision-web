@@ -1,0 +1,568 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --azul:#0057D9;
+    --celeste:#00BFFF;
+    --oscuro:#02142D;
+    --blanco:#FFFFFF;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:#02142D;
+    overflow-x:hidden;
+
+}
+
+.registro{
+
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+    position:relative;
+
+}
+
+.background{
+
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top,#00BFFF33 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#0057D955 0%,transparent 40%),
+    linear-gradient(135deg,#02142D,#063B87,#008CFF);
+    overflow:hidden;
+    z-index:-2;
+
+}
+
+.background span{
+
+    position:absolute;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:white;
+    box-shadow:0 0 20px #00BFFF;
+    animation:particulas linear infinite;
+
+}
+
+.background span:nth-child(1){
+
+    left:10%;
+    animation-duration:12s;
+
+}
+
+.background span:nth-child(2){
+
+    left:25%;
+    animation-duration:18s;
+
+}
+
+.background span:nth-child(3){
+
+    left:40%;
+    animation-duration:15s;
+
+}
+
+.background span:nth-child(4){
+
+    left:60%;
+    animation-duration:20s;
+
+}
+
+.background span:nth-child(5){
+
+    left:75%;
+    animation-duration:17s;
+
+}
+
+.background span:nth-child(6){
+
+    left:90%;
+    animation-duration:14s;
+
+}
+
+.registro-container{
+
+    width:100%;
+    max-width:1300px;
+    display:grid;
+    grid-template-columns:40% 60%;
+    border-radius:30px;
+    overflow:hidden;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.18);
+    box-shadow:0 30px 60px rgba(0,0,0,.35);
+
+}
+.left{
+
+    background:rgba(255,255,255,.05);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:60px;
+    text-align:center;
+
+}
+
+.left h2{
+
+    margin-top:35px;
+    font-size:38px;
+    letter-spacing:3px;
+
+}
+
+.left p{
+
+    margin-top:15px;
+    font-size:22px;
+
+}
+
+.left small{
+
+    margin-top:20px;
+    line-height:30px;
+    color:#d8ecff;
+
+}
+.logo-atom{
+
+    width:230px;
+    height:230px;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.logo-atom img{
+
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:white;
+    padding:10px;
+    z-index:10;
+
+    box-shadow:
+    0 0 20px white,
+    0 0 45px #00BFFF,
+    0 0 90px #008cff;
+
+    animation:pulse 3s infinite;
+
+}
+
+.orbit{
+
+    position:absolute;
+    width:210px;
+    height:80px;
+    border:3px solid rgba(255,255,255,.65);
+    border-radius:50%;
+
+}
+
+.orbit1{
+
+    animation:spin1 8s linear infinite;
+
+}
+
+.orbit2{
+
+    transform:rotate(60deg);
+    animation:spin2 6s linear infinite;
+
+}
+
+.orbit3{
+
+    transform:rotate(-60deg);
+    animation:spin3 5s linear infinite;
+
+}
+.right{
+
+    background:white;
+    padding:60px;
+
+}
+
+.right h1{
+
+    color:#02142D;
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+.right>p{
+
+    color:#666;
+    margin-bottom:35px;
+    font-size:17px;
+
+}
+
+#registroForm{
+
+    width:100%;
+
+}
+
+.row{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+}
+
+.input{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    border:2px solid #E5E7EB;
+    border-radius:15px;
+    padding:16px 18px;
+    margin-bottom:20px;
+    transition:.35s;
+    background:#fff;
+
+}
+
+.input:hover{
+
+    border-color:#00BFFF;
+
+}
+
+.input:focus-within{
+
+    border-color:#0057D9;
+    box-shadow:0 0 15px rgba(0,191,255,.18);
+
+}
+
+.input i{
+
+    color:#0057D9;
+    font-size:18px;
+    width:20px;
+    text-align:center;
+
+}
+
+.input input,
+.input select{
+
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:15px;
+    color:#333;
+
+}
+
+.input select{
+
+    cursor:pointer;
+
+}
+
+.input input::placeholder{
+
+    color:#999;
+
+}
+.terminos{
+
+    margin:15px 0 25px;
+
+}
+
+.terminos label{
+
+    color:#555;
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    line-height:26px;
+    font-size:15px;
+
+}
+
+.terminos input{
+
+    accent-color:#0057D9;
+    margin-top:5px;
+
+}
+
+button{
+
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(90deg,#0057D9,#00BFFF);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    position:relative;
+    overflow:hidden;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 18px 35px rgba(0,87,217,.30);
+
+}
+
+button::before{
+
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,.45),transparent);
+    transition:.8s;
+
+}
+
+button:hover::before{
+
+    left:100%;
+
+}
+
+.login-link{
+
+    margin-top:30px;
+    text-align:center;
+
+}
+
+.login-link p{
+
+    color:#666;
+
+}
+
+.login-link a{
+
+    color:#0057D9;
+    text-decoration:none;
+    font-weight:600;
+
+}
+
+.login-link a:hover{
+
+    color:#00BFFF;
+    text-decoration:underline;
+
+}
+@media(max-width:1100px){
+
+    .registro-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .left{
+
+        padding:50px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .right{
+
+        padding:35px 25px;
+
+    }
+
+    .row{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .logo-atom{
+
+        width:180px;
+        height:180px;
+
+    }
+
+    .logo-atom img{
+
+        width:100px;
+        height:100px;
+
+    }
+
+    .orbit{
+
+        width:170px;
+        height:60px;
+
+    }
+
+    .right h1{
+
+        font-size:34px;
+
+    }
+
+}
+@keyframes particulas{
+
+    0%{
+
+        transform:translateY(100vh) scale(.4);
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    80%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(-120px) scale(1.4);
+        opacity:0;
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes spin1{
+
+    from{ transform:rotate(0deg); }
+
+    to{ transform:rotate(360deg); }
+
+}
+
+@keyframes spin2{
+
+    from{ transform:rotate(60deg); }
+
+    to{ transform:rotate(420deg); }
+
+}
+
+@keyframes spin3{
+
+    from{ transform:rotate(-60deg); }
+
+    to{ transform:rotate(300deg); }
+
+}
+.orbit{
+
+    position:absolute;
+    width:220px;
+    height:80px;
+    border-radius:50%;
+    border:2px solid rgba(255,255,255,.45);
+
+    box-shadow:
+    0 0 12px rgba(255,255,255,.45),
+    0 0 25px rgba(0,191,255,.45);
+
+}
+.background::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+
+    background-size:60px 60px;
+
+    opacity:.35;
+
+}
