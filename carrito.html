@@ -1,236 +1,491 @@
+# carrito.html
+
 <!DOCTYPE html>
+
 <html lang="es">
+
+
 
 <head>
 
-    <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Carrito | Alkaravision</title>
+&#x20;   <meta charset="UTF-8">
 
-    <link rel="stylesheet" href="css/style.css">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+&#x20;   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+&#x20;   <title>Carrito | Alkaravision</title>
+
+
+
+&#x20;   <link rel="stylesheet" href="css/style.css">
+
+
+
+&#x20;   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
 
 </head>
 
+
+
 <body>
+
+
 
 <header class="header">
 
-    <div class="container">
 
-        <a href="index.html" class="logo">
 
-            <img src="img/logo/logo.jpeg" alt="Alkaravision">
+&#x20;   <div class="container">
 
-            <div class="logo-text">
 
-                <h2>ALKARAVISION</h2>
 
-                <span>Internet & Cable</span>
+&#x20;       <a href="index.html" class="logo">
 
-            </div>
 
-        </a>
 
-        <nav class="navbar">
+&#x20;           <img src="img/logo/logo.jpeg" alt="Alkaravision">
 
-            <ul>
 
-                <li><a href="index.html">Inicio</a></li>
 
-                <li><a href="productos.html">Productos</a></li>
+&#x20;           <div class="logo-text">
 
-                <li><a href="contacto.html">Contacto</a></li>
 
-            </ul>
 
-        </nav>
+&#x20;               <h2>ALKARAVISION</h2>
 
-        <div class="acciones">
 
-            <a href="carrito.html" class="cart">
 
-                <i class="fa-solid fa-cart-shopping"></i>
+&#x20;               <span>Internet \& Cable</span>
 
-                <span>0</span>
 
-            </a>
 
-        </div>
+&#x20;           </div>
 
-    </div>
+
+
+&#x20;       </a>
+
+
+
+&#x20;       <nav class="navbar">
+
+
+
+&#x20;           <ul>
+
+
+
+&#x20;               <li><a href="index.html">Inicio</a></li>
+
+
+
+&#x20;               <li><a href="productos.html">Productos</a></li>
+
+
+
+&#x20;               <li><a href="contacto.html">Contacto</a></li>
+
+
+
+&#x20;           </ul>
+
+
+
+&#x20;       </nav>
+
+
+
+&#x20;       <div class="acciones">
+
+
+
+&#x20;           <a href="carrito.html" class="cart">
+
+
+
+&#x20;               <i class="fa-solid fa-cart-shopping"></i>
+
+
+
+&#x20;               <span>0</span>
+
+
+
+&#x20;           </a>
+
+
+
+&#x20;       </div>
+
+
+
+&#x20;   </div>
+
+
 
 </header>
 
+
+
 <section class="carrito-page">
 
-    <div class="container">
 
-        <div class="titulo">
 
-            <span>Mi Compra</span>
+&#x20;   <div class="container">
 
-            <h2>Carrito de Compras</h2>
 
-            <p>
 
-                Revisa los equipos seleccionados antes de continuar con tu pedido.
+&#x20;       <div class="titulo">
 
-            </p>
 
-        </div>
 
-        <div class="carrito-grid">
+&#x20;           <span>Mi Compra</span>
 
-            <div class="carrito-productos">
 
-                <table>
 
-                    <thead>
+&#x20;           <h2>Carrito de Compras</h2>
 
-<tr>
 
-<th>Producto</th>
 
-<th>Precio</th>
+&#x20;           <p>
 
-<th>Cantidad</th>
 
-<th>Subtotal</th>
 
-<th>Eliminar</th>
+&#x20;               Revisa los equipos seleccionados antes de continuar con tu pedido.
 
-</tr>
 
-</thead>
 
-                    <tbody id="lista-carrito">
+&#x20;           </p>
 
-                    </tbody>
 
-                </table>
 
-            </div>
+&#x20;       </div>
 
-            <div class="resumen">
 
-                <h3>Resumen del Pedido</h3>
 
-                <hr>
+&#x20;       <div class="carrito-grid">
 
-                <div class="fila">
 
-                    <span>Productos</span>
 
-                    <strong id="cantidad">0</strong>
+&#x20;           <div class="carrito-productos">
 
-                </div>
 
-                <div class="fila">
 
-                    <span>Total</span>
+&#x20;               <table>
 
-                    <strong id="total">L. 0.00</strong>
 
-                </div>
 
-                <button id="vaciar" class="btn">
+&#x20;                   <thead>
 
-                    Vaciar Carrito
 
-                </button>
 
-                <a href="contacto.html" class="btn2">
+&#x20;                       <tr>
 
-                    Continuar Compra
 
-                </a>
 
-            </div>
+&#x20;                       <th>Producto</th>
 
-        </div>
 
-    </div>
+
+&#x20;                       <th>Precio</th>
+
+
+
+&#x20;                       <th>Cantidad</th>
+
+
+
+&#x20;                       <th>Subtotal</th>
+
+
+
+&#x20;                       <th>Eliminar</th>
+
+
+
+&#x20;                       </tr>
+
+
+
+&#x20;                   </thead>
+
+
+
+&#x20;                   <tbody id="lista-carrito">
+
+
+
+&#x20;                   </tbody>
+
+
+
+&#x20;               </table>
+
+
+
+&#x20;           </div>
+
+
+
+&#x20;           <div class="resumen">
+
+
+
+&#x20;               <h3>Resumen del Pedido</h3>
+
+
+
+&#x20;               <hr>
+
+
+
+&#x20;               <div class="fila">
+
+
+
+&#x20;                   <span>Productos</span>
+
+
+
+&#x20;                   <strong id="cantidad">0</strong>
+
+
+
+&#x20;               </div>
+
+
+
+&#x20;               <div class="fila">
+
+
+
+&#x20;                   <span>Total</span>
+
+
+
+&#x20;                   <strong id="total">L. 0.00</strong>
+
+
+
+&#x20;               </div>
+
+
+
+&#x20;               <button id="vaciar" class="btn">
+
+
+
+&#x20;                   Vaciar Carrito
+
+
+
+&#x20;               </button>
+
+
+
+&#x20;               <button id="btn-continuar" class="btn3" type="button">
+
+&#x20;                   Continuar Compra
+
+&#x20;               </button>
+
+&#x20;           </div>
+
+
+
+&#x20;       </div>
+
+
+
+&#x20;   </div>
+
+
 
 </section>
+
+<div id="modal-overlay" class="modal-overlay">
+
+&#x20;   <div class="modal-box">
+
+&#x20;       <button id="cerrar-modal" class="modal-cerrar" type="button">\&times;</button>
+
+&#x20;       <i class="fa-solid fa-circle-check modal-icono"></i>
+
+&#x20;       <h3>¿Listo para continuar?</h3>
+
+&#x20;       <p>Serás dirigido a la página de contacto para finalizar tu pedido con uno de nuestros asesores.</p>
+
+&#x20;       <div class="modal-botones">
+
+&#x20;           <a href="contacto.html" class="btn">Continuar</a>
+
+&#x20;           <button id="cancelar-modal" class="btn3" type="button">Cancelar</button>
+
+&#x20;       </div>
+
+&#x20;   </div>
+
+</div>
+
 <footer class="footer">
 
-    <div class="footer-container">
 
-        <div class="footer-box">
 
-            <img src="img/logo/logo.jpeg" alt="Alkaravision">
+&#x20;   <div class="footer-container">
 
-            <p>
 
-                Alkaravision ofrece Internet de alta velocidad,
-                televisión por cable y soluciones tecnológicas
-                para hogares y empresas.
 
-            </p>
+&#x20;       <div class="footer-box">
 
-        </div>
 
-        <div class="footer-box">
 
-            <h3>Enlaces</h3>
+&#x20;           <img src="img/logo/logo.jpeg" alt="Alkaravision">
 
-            <a href="index.html">Inicio</a>
-            <a href="planes.html">Planes</a>
-            <a href="productos.html">Productos</a>
-            <a href="contacto.html">Contacto</a>
 
-        </div>
 
-        <div class="footer-box">
+&#x20;           <p>
 
-            <h3>Contacto</h3>
 
-            <p>
 
-                <i class="fa-solid fa-phone"></i>
+&#x20;               Alkaravision ofrece Internet de alta velocidad,
 
-                +504 9903-2999
+&#x20;               televisión por cable y soluciones tecnológicas
 
-            </p>
+&#x20;               para hogares y empresas.
 
-            <p>
 
-                <i class="fa-solid fa-envelope"></i>
 
-                Alkaharavision@alkaravision.com
+&#x20;           </p>
 
-            </p>
 
-        </div>
 
-    </div>
+&#x20;       </div>
 
-    <div class="footer-copy">
 
-        <p>
 
-            © 2026 Alkaravision | Todos los derechos reservados.
+&#x20;       <div class="footer-box">
 
-        </p>
 
-    </div>
+
+&#x20;           <h3>Enlaces</h3>
+
+
+
+&#x20;           <a href="index.html">Inicio</a>
+
+&#x20;           <a href="planes.html">Planes</a>
+
+&#x20;           <a href="productos.html">Productos</a>
+
+&#x20;           <a href="contacto.html">Contacto</a>
+
+
+
+&#x20;       </div>
+
+
+
+&#x20;       <div class="footer-box">
+
+
+
+&#x20;           <h3>Contacto</h3>
+
+
+
+&#x20;           <p>
+
+
+
+&#x20;               <i class="fa-solid fa-phone"></i>
+
+
+
+&#x20;               +504 9999-9999
+
+
+
+&#x20;           </p>
+
+
+
+&#x20;           <p>
+
+
+
+&#x20;               <i class="fa-solid fa-envelope"></i>
+
+
+
+&#x20;               contacto@alkaravision.com
+
+
+
+&#x20;           </p>
+
+
+
+&#x20;       </div>
+
+
+
+&#x20;   </div>
+
+
+
+&#x20;   <div class="footer-copy">
+
+
+
+&#x20;       <p>
+
+
+
+&#x20;           © 2026 Alkaravision | Todos los derechos reservados.
+
+
+
+&#x20;       </p>
+
+
+
+&#x20;   </div>
+
+
 
 </footer>
 
+
+
 <a href="#" class="top">
 
-    <i class="fa-solid fa-arrow-up"></i>
+
+
+&#x20;   <i class="fa-solid fa-arrow-up"></i>
+
+
 
 </a>
 
+
+
 <script src="js/main.js"></script>
+
+
 
 <script src="js/carrito-pagina.js"></script>
 
+
+
 </body>
+
+
 
 </html>
